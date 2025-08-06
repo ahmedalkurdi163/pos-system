@@ -1,0 +1,80 @@
+<div class="card">
+    <div class="card-header">
+        <!-- inter polashain -->
+        {{title}}
+    </div>
+    <div class="card-body">
+        <div class="row">
+            <div class="col-md-2">
+                Filter by:
+            </div>
+            <div class="col-md-4">
+                <!-- two way binding -->
+                <input type="text" [(ngModel)]="listFilter" />
+            </div>
+
+        </div>
+        <div class="row">
+            <div class="col-md-6">
+                <h4>Filtered by: {{listFilter}}</h4>
+            </div>
+        </div>
+        <div class="table-responsive">
+            <!-- @if (products.length) -->
+            <!-- هيك بشكل ديناميكي بتعمل subscribe وايضا unsubscribe لما بينتهي -->
+            <!-- @if (true) بدلا من-->
+            @if ((products$ | async)?.length)
+            {
+            <table class="table">
+                <thead>
+                    <tr>
+                        <!-- Event binding -->
+                        <!-- inner condition -->
+                        <th><button class="btn btn-primary" (click)="toggleImage()">{{showImage ? 'Hide' : 'Show'}}
+                                Image </button></th>
+                        <th>Product</th>
+                        <th>Category</th>
+                        <th>Code</th>
+                        <th>Available</th>
+                        <th>Price</th>
+                        <th>Star Rating</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- @for (product of fileteredProducts; track $index) -->
+                    <!-- @for (product of products$ | async ; track $index) -->
+                    @for (product of productswithCategories$ | async ; track $index)
+                    {
+                    <tr>
+                        <!-- property binding هي [src]  -->
+                        <td>
+                            @if(showImage){
+                            <img [src]="product.ImageUrl" [title]="product.ProductName" [style.width.px]="imageWidth" />
+                            }
+                        </td>
+                        <td><a [routerLink]="['/products', product.ProductId]">{{product.ProductName}}</a></td>
+                        <td>{{product.category}}</td>
+                        <!-- <td>{{product.ProductCode | lowercase}}</td> -->
+                        <td>{{product.ProductCode | convertToSpace:'1' | lowercase}}</td>
+                        <td>{{product.ReleaseDate | date}}</td>
+                        <!-- digits info -->
+                        <td>{{product.price | currency:'USD':'symbol':'1.2-2'}}</td>
+                        <td><amzn-star (ratingClicked)="onStarRatingClicked($event)"
+                                [rating]="product.starRating"></amzn-star></td>
+
+                    </tr>
+                    } @empty {
+                    <!-- /حاليا مارح تظهر بسبب ال if الي بالاعلى -->
+                    there are no products
+                    }
+                </tbody>
+            </table>
+            }
+        </div>
+    </div>
+
+</div>
+<!-- انواع ال pipes
+ custom pipe
+ 3r 
+-->

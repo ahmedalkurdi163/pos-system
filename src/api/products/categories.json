@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "name": "Android Phones",
+        "description": "Android Phones Category"
+    },
+    {
+        "id": 2,
+        "name": "IOS Phones",
+        "description": "IOS Phones Category"
+    }
+]
