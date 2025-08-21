@@ -1,16 +1,14 @@
 ﻿using Domain.Entities;
 using Infrastructure.DbContexts;
+using Infrastructure.Extensions;
+using Infrastructure.Repositories;
+using Infrastructure.Repositories.IRepositories;
+using Infrastructure.Services;
+using Infrastructure.ViewModels.Profiles;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
-using AutoMapper;
-using Microsoft.Extensions.DependencyInjection;
-using Infrastructure.ViewModels.Profiles;
-using Infrastructure.Extensions;
 using Microsoft.Extensions.FileProviders;
 using Microsoft.OpenApi.Models;
-using Infrastructure.Services;
-using Infrastructure.Repositories.IRepositories;
-using Infrastructure.Repositories;
 
 
 
@@ -126,7 +124,25 @@ builder.Services.AddCors(options =>
         });
 });
 
+
+//******************************************************************************************
+
+// إضافة CORS
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("AllowAngular",
+        policy => policy.WithOrigins("http://localhost:4200")
+                        .AllowAnyHeader()
+                        .AllowAnyMethod());
+});
+
+//******************************************************************************************
+
 var app = builder.Build();
+
+
+// استخدام CORS
+app.UseCors("AllowAngular");
 
 app.UseCors("AllowAngular");
 
@@ -173,5 +189,5 @@ app.UseHttpsRedirection();
 //app.UseExceptionHandler();
 
 app.MapControllers();
-
+    
 app.Run();

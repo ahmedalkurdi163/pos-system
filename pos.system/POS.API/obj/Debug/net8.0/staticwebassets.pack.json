@@ -1,0 +1,41 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\NORSIN\\Desktop\\The-End\\pos-system\\pos.system\\POS.API\\wwwroot\\uploads\\22e7e0a4-eb7a-47ee-977d-ec827bb18ea0.jpg",
+      "PackagePath": "staticwebassets\\uploads\\22e7e0a4-eb7a-47ee-977d-ec827bb18ea0.jpg"
+    },
+    {
+      "Id": "C:\\Users\\NORSIN\\Desktop\\The-End\\pos-system\\pos.system\\POS.API\\wwwroot\\uploads\\3e01561c-e5ec-4031-81ee-f6d3ca9c2142.jpg",
+      "PackagePath": "staticwebassets\\uploads\\3e01561c-e5ec-4031-81ee-f6d3ca9c2142.jpg"
+    },
+    {
+      "Id": "C:\\Users\\NORSIN\\Desktop\\The-End\\pos-system\\pos.system\\POS.API\\wwwroot\\uploads\\618d22ff-66f9-4c71-bf6c-eb659cfb8537.jpg",
+      "PackagePath": "staticwebassets\\uploads\\618d22ff-66f9-4c71-bf6c-eb659cfb8537.jpg"
+    },
+    {
+      "Id": "C:\\Users\\NORSIN\\Desktop\\The-End\\pos-system\\pos.system\\POS.API\\wwwroot\\uploads\\958e00a3-9098-4224-9b3c-57a49d901ffd.jpg",
+      "PackagePath": "staticwebassets\\uploads\\958e00a3-9098-4224-9b3c-57a49d901ffd.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.POS.API.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.POS.API.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.POS.API.props",
+      "PackagePath": "build\\POS.API.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.POS.API.props",
+      "PackagePath": "buildMultiTargeting\\POS.API.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.POS.API.props",
+      "PackagePath": "buildTransitive\\POS.API.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

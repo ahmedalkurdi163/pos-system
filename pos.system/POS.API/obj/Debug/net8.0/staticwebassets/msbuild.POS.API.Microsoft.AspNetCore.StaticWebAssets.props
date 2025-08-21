@@ -1,0 +1,76 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\22e7e0a4-eb7a-47ee-977d-ec827bb18ea0.jpg'))">
+      <SourceType>Package</SourceType>
+      <SourceId>POS.API</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/POS.API</BasePath>
+      <RelativePath>uploads/22e7e0a4-eb7a-47ee-977d-ec827bb18ea0.jpg</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>se9sdzp2fp</Fingerprint>
+      <Integrity>pMcNSqFvAycmdonvEyGAmSfDKLuHmqVIkMuX0ikbkR0=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\22e7e0a4-eb7a-47ee-977d-ec827bb18ea0.jpg'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\3e01561c-e5ec-4031-81ee-f6d3ca9c2142.jpg'))">
+      <SourceType>Package</SourceType>
+      <SourceId>POS.API</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/POS.API</BasePath>
+      <RelativePath>uploads/3e01561c-e5ec-4031-81ee-f6d3ca9c2142.jpg</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>se9sdzp2fp</Fingerprint>
+      <Integrity>pMcNSqFvAycmdonvEyGAmSfDKLuHmqVIkMuX0ikbkR0=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\3e01561c-e5ec-4031-81ee-f6d3ca9c2142.jpg'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\618d22ff-66f9-4c71-bf6c-eb659cfb8537.jpg'))">
+      <SourceType>Package</SourceType>
+      <SourceId>POS.API</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/POS.API</BasePath>
+      <RelativePath>uploads/618d22ff-66f9-4c71-bf6c-eb659cfb8537.jpg</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>se9sdzp2fp</Fingerprint>
+      <Integrity>pMcNSqFvAycmdonvEyGAmSfDKLuHmqVIkMuX0ikbkR0=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\618d22ff-66f9-4c71-bf6c-eb659cfb8537.jpg'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\958e00a3-9098-4224-9b3c-57a49d901ffd.jpg'))">
+      <SourceType>Package</SourceType>
+      <SourceId>POS.API</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/POS.API</BasePath>
+      <RelativePath>uploads/958e00a3-9098-4224-9b3c-57a49d901ffd.jpg</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>se9sdzp2fp</Fingerprint>
+      <Integrity>pMcNSqFvAycmdonvEyGAmSfDKLuHmqVIkMuX0ikbkR0=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\958e00a3-9098-4224-9b3c-57a49d901ffd.jpg'))</OriginalItemSpec>
+    </StaticWebAsset>
+  </ItemGroup>
+</Project>

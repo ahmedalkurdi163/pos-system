@@ -1,0 +1,434 @@
+{
+  "Version": 1,
+  "Hash": "nE5rYaHF2iclt5Ja1Mtz75tazcSU+BF9H9N9UMhl6js=",
+  "Source": "POS.API",
+  "BasePath": "_content/POS.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "POS.API\\wwwroot",
+      "Source": "POS.API",
+      "ContentRoot": "C:\\Users\\NORSIN\\Desktop\\The-End\\pos-system\\pos.system\\POS.API\\wwwroot\\",
+      "BasePath": "_content/POS.API",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\NORSIN\\Desktop\\The-End\\pos-system\\pos.system\\POS.API\\wwwroot\\uploads\\22e7e0a4-eb7a-47ee-977d-ec827bb18ea0.jpg",
+      "SourceId": "POS.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\NORSIN\\Desktop\\The-End\\pos-system\\pos.system\\POS.API\\wwwroot\\",
+      "BasePath": "_content/POS.API",
+      "RelativePath": "uploads/22e7e0a4-eb7a-47ee-977d-ec827bb18ea0#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "se9sdzp2fp",
+      "Integrity": "pMcNSqFvAycmdonvEyGAmSfDKLuHmqVIkMuX0ikbkR0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\22e7e0a4-eb7a-47ee-977d-ec827bb18ea0.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\NORSIN\\Desktop\\The-End\\pos-system\\pos.system\\POS.API\\wwwroot\\uploads\\3e01561c-e5ec-4031-81ee-f6d3ca9c2142.jpg",
+      "SourceId": "POS.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\NORSIN\\Desktop\\The-End\\pos-system\\pos.system\\POS.API\\wwwroot\\",
+      "BasePath": "_content/POS.API",
+      "RelativePath": "uploads/3e01561c-e5ec-4031-81ee-f6d3ca9c2142#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "se9sdzp2fp",
+      "Integrity": "pMcNSqFvAycmdonvEyGAmSfDKLuHmqVIkMuX0ikbkR0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\3e01561c-e5ec-4031-81ee-f6d3ca9c2142.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\NORSIN\\Desktop\\The-End\\pos-system\\pos.system\\POS.API\\wwwroot\\uploads\\618d22ff-66f9-4c71-bf6c-eb659cfb8537.jpg",
+      "SourceId": "POS.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\NORSIN\\Desktop\\The-End\\pos-system\\pos.system\\POS.API\\wwwroot\\",
+      "BasePath": "_content/POS.API",
+      "RelativePath": "uploads/618d22ff-66f9-4c71-bf6c-eb659cfb8537#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "se9sdzp2fp",
+      "Integrity": "pMcNSqFvAycmdonvEyGAmSfDKLuHmqVIkMuX0ikbkR0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\618d22ff-66f9-4c71-bf6c-eb659cfb8537.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\NORSIN\\Desktop\\The-End\\pos-system\\pos.system\\POS.API\\wwwroot\\uploads\\958e00a3-9098-4224-9b3c-57a49d901ffd.jpg",
+      "SourceId": "POS.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\NORSIN\\Desktop\\The-End\\pos-system\\pos.system\\POS.API\\wwwroot\\",
+      "BasePath": "_content/POS.API",
+      "RelativePath": "uploads/958e00a3-9098-4224-9b3c-57a49d901ffd#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "se9sdzp2fp",
+      "Integrity": "pMcNSqFvAycmdonvEyGAmSfDKLuHmqVIkMuX0ikbkR0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\958e00a3-9098-4224-9b3c-57a49d901ffd.jpg"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "uploads/22e7e0a4-eb7a-47ee-977d-ec827bb18ea0.jpg",
+      "AssetFile": "C:\\Users\\NORSIN\\Desktop\\The-End\\pos-system\\pos.system\\POS.API\\wwwroot\\uploads\\22e7e0a4-eb7a-47ee-977d-ec827bb18ea0.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "55083"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"pMcNSqFvAycmdonvEyGAmSfDKLuHmqVIkMuX0ikbkR0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 20 Aug 2025 16:14:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-pMcNSqFvAycmdonvEyGAmSfDKLuHmqVIkMuX0ikbkR0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/22e7e0a4-eb7a-47ee-977d-ec827bb18ea0.se9sdzp2fp.jpg",
+      "AssetFile": "C:\\Users\\NORSIN\\Desktop\\The-End\\pos-system\\pos.system\\POS.API\\wwwroot\\uploads\\22e7e0a4-eb7a-47ee-977d-ec827bb18ea0.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "55083"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"pMcNSqFvAycmdonvEyGAmSfDKLuHmqVIkMuX0ikbkR0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 20 Aug 2025 16:14:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "se9sdzp2fp"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/22e7e0a4-eb7a-47ee-977d-ec827bb18ea0.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-pMcNSqFvAycmdonvEyGAmSfDKLuHmqVIkMuX0ikbkR0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/3e01561c-e5ec-4031-81ee-f6d3ca9c2142.jpg",
+      "AssetFile": "C:\\Users\\NORSIN\\Desktop\\The-End\\pos-system\\pos.system\\POS.API\\wwwroot\\uploads\\3e01561c-e5ec-4031-81ee-f6d3ca9c2142.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "55083"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"pMcNSqFvAycmdonvEyGAmSfDKLuHmqVIkMuX0ikbkR0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 20 Aug 2025 16:14:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-pMcNSqFvAycmdonvEyGAmSfDKLuHmqVIkMuX0ikbkR0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/3e01561c-e5ec-4031-81ee-f6d3ca9c2142.se9sdzp2fp.jpg",
+      "AssetFile": "C:\\Users\\NORSIN\\Desktop\\The-End\\pos-system\\pos.system\\POS.API\\wwwroot\\uploads\\3e01561c-e5ec-4031-81ee-f6d3ca9c2142.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "55083"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"pMcNSqFvAycmdonvEyGAmSfDKLuHmqVIkMuX0ikbkR0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 20 Aug 2025 16:14:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "se9sdzp2fp"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/3e01561c-e5ec-4031-81ee-f6d3ca9c2142.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-pMcNSqFvAycmdonvEyGAmSfDKLuHmqVIkMuX0ikbkR0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/618d22ff-66f9-4c71-bf6c-eb659cfb8537.jpg",
+      "AssetFile": "C:\\Users\\NORSIN\\Desktop\\The-End\\pos-system\\pos.system\\POS.API\\wwwroot\\uploads\\618d22ff-66f9-4c71-bf6c-eb659cfb8537.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "55083"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"pMcNSqFvAycmdonvEyGAmSfDKLuHmqVIkMuX0ikbkR0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 20 Aug 2025 16:14:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-pMcNSqFvAycmdonvEyGAmSfDKLuHmqVIkMuX0ikbkR0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/618d22ff-66f9-4c71-bf6c-eb659cfb8537.se9sdzp2fp.jpg",
+      "AssetFile": "C:\\Users\\NORSIN\\Desktop\\The-End\\pos-system\\pos.system\\POS.API\\wwwroot\\uploads\\618d22ff-66f9-4c71-bf6c-eb659cfb8537.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "55083"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"pMcNSqFvAycmdonvEyGAmSfDKLuHmqVIkMuX0ikbkR0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 20 Aug 2025 16:14:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "se9sdzp2fp"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/618d22ff-66f9-4c71-bf6c-eb659cfb8537.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-pMcNSqFvAycmdonvEyGAmSfDKLuHmqVIkMuX0ikbkR0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/958e00a3-9098-4224-9b3c-57a49d901ffd.jpg",
+      "AssetFile": "C:\\Users\\NORSIN\\Desktop\\The-End\\pos-system\\pos.system\\POS.API\\wwwroot\\uploads\\958e00a3-9098-4224-9b3c-57a49d901ffd.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "55083"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"pMcNSqFvAycmdonvEyGAmSfDKLuHmqVIkMuX0ikbkR0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 20 Aug 2025 16:14:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-pMcNSqFvAycmdonvEyGAmSfDKLuHmqVIkMuX0ikbkR0="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/958e00a3-9098-4224-9b3c-57a49d901ffd.se9sdzp2fp.jpg",
+      "AssetFile": "C:\\Users\\NORSIN\\Desktop\\The-End\\pos-system\\pos.system\\POS.API\\wwwroot\\uploads\\958e00a3-9098-4224-9b3c-57a49d901ffd.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "55083"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"pMcNSqFvAycmdonvEyGAmSfDKLuHmqVIkMuX0ikbkR0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 20 Aug 2025 16:14:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "se9sdzp2fp"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/958e00a3-9098-4224-9b3c-57a49d901ffd.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-pMcNSqFvAycmdonvEyGAmSfDKLuHmqVIkMuX0ikbkR0="
+        }
+      ]
+    }
+  ]
+}
